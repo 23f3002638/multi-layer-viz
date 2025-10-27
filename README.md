@@ -81,7 +81,7 @@ This project is structured for easy unit and integration testing using **Jest** 
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/23f3002638/multi-layer-viz.git](https://github.com/23f3002638/multi-layer-viz)
+    git clone https://github.com/23f3002638/multi-layer-viz.git
     cd multi-layer-viz
     ```
 
